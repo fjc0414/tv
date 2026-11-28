@@ -625,11 +625,11 @@ http://192.168.3.1:4022/rtp/239.94.0.70:5140?fcc=118.119.178.42:8027
 http://192.168.3.1:4023/rtp/239.0.0.2:5140
 #EXTINF:-1 tvg-id="1354" tvg-name="SCTV3" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan1.png" group-title="四川频道",四川经济
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227415/index.m3u8
-#EXTINF:-1 tvg-id="1353" tvg-name="SCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan2.png" group-title="四川频道",四川文体旅游
+#EXTINF:-1 tvg-id="1353" tvg-name="SCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan2.png" group-title="四川频道",四川文旅体育
 http://192.168.3.1:4022/rtp/239.94.0.71:5140?fcc=118.119.178.42:8027
-#EXTINF:-1 tvg-id="1353" tvg-name="SCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan2.png" group-title="四川频道",四川文体旅游
+#EXTINF:-1 tvg-id="1353" tvg-name="SCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan2.png" group-title="四川频道",四川文旅体育
 http://192.168.3.1:4023/rtp/239.0.0.3:5140
-#EXTINF:-1 tvg-id="1353" tvg-name="SCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan2.png" group-title="四川频道",四川文体旅游
+#EXTINF:-1 tvg-id="1353" tvg-name="SCTV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan2.png" group-title="四川频道",四川文旅体育
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227413/index.m3u8
 #EXTINF:-1 tvg-id="1355" tvg-name="SCTV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan3.png" group-title="四川频道",四川新闻
 http://192.168.3.1:4022/rtp/239.94.0.72:5140?fcc=118.119.178.42:8027
@@ -643,11 +643,11 @@ http://192.168.3.1:4022/rtp/239.94.0.73:5140?fcc=118.119.178.42:8027
 http://192.168.3.1:4023/rtp/239.0.0.5:5140
 #EXTINF:-1 tvg-id="1356" tvg-name="SCTV5" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan4.png" group-title="四川频道",四川影视文艺
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227409/index.m3u8
-#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇女儿童
+#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇儿
 http://192.168.3.1:4022/rtp/239.94.0.75:5140?fcc=118.119.178.42:8027
-#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇女儿童
+#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇儿
 http://192.168.3.1:4023/rtp/239.0.0.7:5140
-#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇女儿童
+#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇儿
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227405/index.m3u8
 #EXTINF:-1 tvg-id="1361" tvg-name="SCTV8" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan7.png" group-title="四川频道",四川科教
 http://192.168.3.1:4022/rtp/239.94.0.76:5140?fcc=118.119.178.42:8027
