@@ -407,9 +407,9 @@ http://sc.rrs.169ol.com/PLTV/88888888/224/3221227411/index.m3u8
 http://192.168.2.1:4023/rtp/239.0.0.5:5140
 #EXTINF:-1 tvg-id="1356" tvg-name="SCTV5" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan4.png" group-title="四川频道",四川影视文艺
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227409/index.m3u8
-#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇女儿童
+#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇儿
 http://192.168.2.1:4023/rtp/239.0.0.7:5140
-#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇女儿童
+#EXTINF:-1 tvg-id="1358" tvg-name="SCTV7" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan5.png" group-title="四川频道",四川妇儿
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227405/index.m3u8
 #EXTINF:-1 tvg-id="1361" tvg-name="SCTV8" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Sichuan7.png" group-title="四川频道",四川科教
 http://192.168.2.1:4023/rtp/239.0.0.186:5140
