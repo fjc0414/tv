@@ -505,9 +505,9 @@ http://192.168.3.1:4023/rtp/239.0.0.56:5140
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227345/index.m3u8
 #EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/辽宁卫视.png" group-title="卫视频道",辽宁卫视
 http://192.168.3.10:3566/630291707
-#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/辽宁卫视.png" group-title="卫视频道",辽宁卫视
+#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/辽宁卫视.png" group-title="卫视频道",辽宁卫视4K
 http://192.168.3.1:4023/rtp/239.0.0.220:5140
-#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/辽宁卫视.png" group-title="卫视频道",辽宁卫视
+#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视4K" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/辽宁卫视.png" group-title="卫视频道",辽宁卫视4K
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227988/index.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="山西卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/山西卫视.png" group-title="卫视频道",山西卫视
 http://192.168.3.1:4022/rtp/239.94.0.93:5140?fcc=118.119.178.42:8027
