@@ -992,12 +992,10 @@ http://sc.rrs.169ol.com/PLTV/88888888/224/3221227982/index.m3u8
 http://192.168.3.10:3566/961930369
 #EXTINF:-1 tvg-id="1645" tvg-name="梨园" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/梨园频道.png" group-title="特色频道",梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
-#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/东方财经.png" group-title="特色频道",东方财经
-http://192.168.3.1:4022/rtp/239.94.1.59:5140?fcc=118.119.178.42:8027
+#EXTINF:-1 tvg-id="1258" tvg-name="第一财经" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/第一财经.png" group-title="特色频道",第一财经
+http://192.168.3.1:4022/rtp/239.94.1.68:5140
 #EXTINF:-1 tvg-id="" tvg-name="家庭理财" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/家庭理财.png" group-title="特色频道",家庭理财
 http://192.168.3.1:4022/rtp/239.94.1.50:5140?fcc=118.119.178.42:8027
-#EXTINF:-1 tvg-id="1712" tvg-name="财富天下" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/财富天下.png" group-title="特色频道",财富天下
-http://192.168.3.1:4022/rtp/239.94.1.42:5140
 #EXTINF:-1 tvg-id="1712" tvg-name="财富天下" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/财富天下.png" group-title="特色频道",财富天下
 http://192.168.3.1:4023/rtp/239.0.0.34:5140
 #EXTINF:-1 tvg-id="1712" tvg-name="财富天下" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/财富天下.png" group-title="特色频道",财富天下
