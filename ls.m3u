@@ -653,27 +653,27 @@ http://sc.rrs.169ol.com/PLTV/88888888/224/3221227553/index.m3u8
 http://192.168.2.1:4023/rtp/239.0.0.77:5140
 #EXTINF:-1 tvg-id="1173" tvg-name="北京纪实" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/北京纪实.png" group-title="特色频道",北京纪实科教
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221228069/index.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="中国教育1台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV1.png" group-title="特色频道",中国教育1台
+#EXTINF:-1 tvg-id="73" tvg-name="CETV1" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV1.png" group-title="特色频道",CETV1
 http://192.168.2.1:4023/rtp/239.0.0.51:5140
-#EXTINF:-1 tvg-id="73" tvg-name="中国教育1台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV1.png" group-title="特色频道",中国教育1台
+#EXTINF:-1 tvg-id="73" tvg-name="CETV1" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV1.png" group-title="特色频道",CETV1
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227339/index.m3u8
-#EXTINF:-1 tvg-id="73" tvg-name="中国教育1台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV1.png" group-title="特色频道",中国教育1台
+#EXTINF:-1 tvg-id="73" tvg-name="CETV1" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV1.png" group-title="特色频道",CETV1
 http://192.168.2.1:3566/923287154
-#EXTINF:-1 tvg-id="74" tvg-name="中国教育2台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV2.png" group-title="特色频道",中国教育2台
+#EXTINF:-1 tvg-id="74" tvg-name="CETV2" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV2.png" group-title="特色频道",CETV2
 http://192.168.2.1:4023/rtp/239.0.0.196:5140
-#EXTINF:-1 tvg-id="74" tvg-name="中国教育2台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV2.png" group-title="特色频道",中国教育2台
+#EXTINF:-1 tvg-id="74" tvg-name="CETV2" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV2.png" group-title="特色频道",CETV2
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227940/index.m3u8
-#EXTINF:-1 tvg-id="74" tvg-name="中国教育2台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV2.png" group-title="特色频道",中国教育2台
+#EXTINF:-1 tvg-id="74" tvg-name="CETV2" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV2.png" group-title="特色频道",CETV2
 http://192.168.2.1:3566/923287211
-#EXTINF:-1 tvg-id="74" tvg-name="中国教育3台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV3.png" group-title="特色频道",中国教育3台
+#EXTINF:-1 tvg-id="74" tvg-name="CETV3" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV3.png" group-title="特色频道",CETV3
 http://107.150.60.122/live/cetv3.m3u8
-#EXTINF:-1 tvg-id="74" tvg-name="中国教育3台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV3.png" group-title="特色频道",中国教育3台
+#EXTINF:-1 tvg-id="74" tvg-name="CETV3" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV3.png" group-title="特色频道",CETV3
 http://198.204.228.26/live/cetv3.m3u8
-#EXTINF:-1 tvg-id="1860" tvg-name="中国教育4台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV4.png" group-title="特色频道",中国教育4台
+#EXTINF:-1 tvg-id="1860" tvg-name="CETV4" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV4.png" group-title="特色频道",CETV4
 http://192.168.2.1:4023/rtp/239.0.0.98:5140
-#EXTINF:-1 tvg-id="1860" tvg-name="中国教育4台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV4.png" group-title="特色频道",中国教育4台
+#EXTINF:-1 tvg-id="1860" tvg-name="CETV4" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV4.png" group-title="特色频道",CETV4
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221228104/index.m3u8
-#EXTINF:-1 tvg-id="1860" tvg-name="中国教育4台" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV4.png" group-title="特色频道",中国教育4台
+#EXTINF:-1 tvg-id="1860" tvg-name="CETV4" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CET/CETV4.png" group-title="特色频道",CETV4
 http://192.168.2.1:3566/923287339
 #EXTINF:-1 tvg-id="1274" tvg-name="金色学堂" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/DIG/金色学堂.png" group-title="特色频道",金色学堂
 http://192.168.2.1:4023/rtp/239.0.0.32:5140
@@ -697,9 +697,9 @@ http://192.168.2.1:3566/959986618
 http://192.168.2.1:4023/rtp/239.0.0.95:5140
 #EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/金鹰卡通.png" group-title="特色频道",金鹰卡通
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227149/index.m3u8
-#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/卡酷少儿.png" group-title="特色频道",卡酷动画
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷少儿" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/卡酷少儿.png" group-title="特色频道",卡酷少儿
 http://192.168.2.1:4023/rtp/239.0.0.75:5140
-#EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/卡酷少儿.png" group-title="特色频道",卡酷动画
+#EXTINF:-1 tvg-id="67" tvg-name="卡酷少儿" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/卡酷少儿.png" group-title="特色频道",卡酷少儿
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227189/index.m3u8
 #EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" tvg-logo="https://ghproxy.io/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/嘉佳卡通.png" group-title="特色频道",嘉佳卡通
 http://192.168.2.1:3566/614952364
